@@ -85,6 +85,7 @@
       appended with:
     - fabric8/fabric/fabric8-karaf/src/main/append-resources/common/etc/system.properties (non-filtered)
       appended with:
+    - fuse/mq/mq-assembly/shared/src/main/resources/snippets/system-mq.properties (non-filtered)
  - etc/config.properties
     - karaf/assemblies/apache-karaf/src/main/filtered-resources/etc/config.properties (filtered)
       appended with:
