@@ -23,7 +23,7 @@
 ## Fabric8 (zip, tgz)
 
  - etc/org.ops4j.pax.logging.cfg
-    - fabric8/fabric/fabric8-karaf/src/main/resources/etc/org.ops4j.pax.url.mvn.cfg (filtered)
+    - fabric8/fabric/fabric8-karaf/src/main/resources/etc/org.ops4j.pax.logging.cfg (filtered)
  - etc/org.ops4j.pax.url.mvn.cfg
     - fabric8/fabric/fabric8-karaf/src/main/resources/etc/org.ops4j.pax.url.mvn.cfg (filtered)
  - etc/system.properties
